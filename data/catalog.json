@@ -44829,15 +44829,15 @@
       "display_order": 3
     }
   ],
-  "generated_at": "2026-12-03T22:04:32.022Z",
+  "generated_at": "2026-12-03T22:07:30.279Z",
   "warnings": [],
   "partial": false,
   "performance": {
-    "products_ms": 4752,
-    "collections_ms": 1074,
-    "gifts_ms": 1877,
-    "banks_ms": 301,
-    "total_ms": 8004,
+    "products_ms": 2849,
+    "collections_ms": 1055,
+    "gifts_ms": 2744,
+    "banks_ms": 777,
+    "total_ms": 7431,
     "product_count": 362,
     "collection_count": 0,
     "bank_count": 3
