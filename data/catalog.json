@@ -38996,7 +38996,7 @@
       "search_keywords": "",
       "image": "https://drive.google.com/thumbnail?id=1ctwYR8evbA4ekouCFz4EniW5lGzCteL4&sz=w2000",
       "status": "active",
-      "stock": 998,
+      "stock": 997,
       "product_type": "preorder",
       "crate_available": "",
       "crate_fee": 0,
@@ -44829,15 +44829,15 @@
       "display_order": 3
     }
   ],
-  "generated_at": "2026-12-16T13:02:36.709Z",
+  "generated_at": "2026-12-25T13:42:29.927Z",
   "warnings": [],
   "partial": false,
   "performance": {
-    "products_ms": 5063,
-    "collections_ms": 1231,
-    "gifts_ms": 2395,
-    "banks_ms": 923,
-    "total_ms": 9614,
+    "products_ms": 2901,
+    "collections_ms": 1502,
+    "gifts_ms": 1585,
+    "banks_ms": 246,
+    "total_ms": 6234,
     "product_count": 362,
     "collection_count": 0,
     "bank_count": 3
