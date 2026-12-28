@@ -3574,15 +3574,15 @@
       "display_order": 3
     }
   ],
-  "generated_at": "2026-12-28T04:14:27.852Z",
+  "generated_at": "2026-12-28T04:15:29.038Z",
   "warnings": [],
   "partial": false,
   "performance": {
-    "products_ms": 2143,
-    "collections_ms": 658,
-    "gifts_ms": 1494,
-    "banks_ms": 318,
-    "total_ms": 4613,
+    "products_ms": 2640,
+    "collections_ms": 1157,
+    "gifts_ms": 2209,
+    "banks_ms": 176,
+    "total_ms": 6182,
     "product_count": 0,
     "collection_count": 0,
     "bank_count": 3
